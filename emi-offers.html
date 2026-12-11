@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Royal Enfield EMI and Finance Options in Chennai</title>
+
+    <meta name="description" content="Explore Royal Enfield bike finance options in Chennai. Calculate your monthly EMI and learn about down payments, loan tenure and finance steps.">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/royal enfield logo.jpg" alt="Royal Enfield logo">
+                <span>ROYAL ENFIELD</span>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html#home">Home</a></li>
+                <li><a href="./showroom.html">Showrooms</a></li>
+                <li><a href="./bikes.html">Bikes</a></li>
+                <li><a href="./prices.html">Price</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./emi-offers.html">EMI & Offers</a></li>
+                <li><a href="./why-choose-us.html">Why Choose Us</a></li>
+                <li><a href="./faq.html">FAQ</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./test-ride.html" class="nav-button">Book a Test Ride</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="emi-hero">
+        <div class="emi-hero-content">
+            <span>RIDE YOUR DREAM</span>
+            <h1>Royal Enfield EMI and Finance Options in Chennai</h1>
+            <p>
+                Explore bike finance options and estimate your monthly EMI
+                before planning your Royal Enfield purchase.
+            </p>
+            <a href="#emi-calculator" class="emi-btn">Calculate Your EMI</a>
+        </div>
+    </section>
+
+    <!-- FINANCE SECTION -->
+    <section class="finance-section">
+        <div class="emi-heading">
+            <span>BIKE FINANCE</span>
+            <h2>Explore Royal Enfield Finance Options</h2>
+            <p>
+                Understand the basic finance options available when purchasing
+                a Royal Enfield motorcycle.
+            </p>
+        </div>
+
+        <div class="finance-grid">
+
+            <div class="finance-card">
+                <div class="finance-icon">💰</div>
+                <h3>Down Payment</h3>
+                <p>
+                    Pay an initial amount towards your motorcycle purchase.
+                    The remaining eligible amount may be financed through a loan.
+                </p>
+            </div>
+
+            <div class="finance-card">
+                <div class="finance-icon">📅</div>
+                <h3>Flexible Loan Tenure</h3>
+                <p>
+                    Loan repayment periods depend on the lender's terms,
+                    your eligibility and the selected finance plan.
+                </p>
+            </div>
+
+            <div class="finance-card">
+                <div class="finance-icon">🏦</div>
+                <h3>Finance Assistance</h3>
+                <p>
+                    Ask the showroom about available finance providers,
+                    interest rates and required documents.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EMI CALCULATOR -->
+    <section class="emi-calculator-section" id="emi-calculator">
+
+        <div class="emi-heading">
+            <span>EMI CALCULATOR</span>
+            <h2>Calculate Your Monthly Bike EMI</h2>
+            <p>
+                Enter your estimated bike price and loan details to calculate
+                an approximate monthly EMI.
+            </p>
+        </div>
+
+        <div class="emi-calculator">
+
+            <div class="emi-form">
+
+                <label for="bikePrice">On-Road Bike Price (₹)</label>
+                <input type="number" id="bikePrice"
+                       placeholder="Example: 250000" min="1">
+
+                <label for="downPayment">Down Payment (₹)</label>
+                <input type="number" id="downPayment"
+                       placeholder="Example: 50000" min="0">
+
+                <label for="interestRate">Annual Interest Rate (%)</label>
+                <input type="number" id="interestRate"
+                       placeholder="Example: 10" min="0" step="0.1">
+
+                <label for="loanTenure">Loan Tenure</label>
+                <select id="loanTenure">
+                    <option value="12">12 Months</option>
+                    <option value="24" selected>24 Months</option>
+                    <option value="36">36 Months</option>
+                    <option value="48">48 Months</option>
+                    <option value="60">60 Months</option>
+                </select>
+
+                <button type="button" id="calculateEmi" class="emi-submit">
+                    Calculate EMI
+                </button>
+
+                <p id="emiMessage"></p>
+
+            </div>
+
+            <div class="emi-result">
+                <span>YOUR ESTIMATED MONTHLY EMI</span>
+                <h2 id="monthlyEmi">₹0</h2>
+
+                <div class="emi-result-details">
+                    <p>Loan Amount: <strong id="loanAmount">₹0</strong></p>
+                    <p>Total Interest: <strong id="totalInterest">₹0</strong></p>
+                    <p>Total Payment: <strong id="totalPayment">₹0</strong></p>
+                </div>
+
+                <small>
+                    This is an illustrative estimate. Actual EMI may vary
+                    depending on lender terms, fees and eligibility.
+                </small>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OFFERS SECTION -->
+    <section class="offers-section" id="offers">
+
+        <div class="emi-heading">
+            <span>OFFERS AND BENEFITS</span>
+            <h2>Explore Bike Purchase Offers</h2>
+            <p>
+                Ask an authorised showroom about currently available
+                promotions and finance benefits.
+            </p>
+        </div>
+
+        <div class="offers-grid">
+
+            <div class="offer-card">
+                <div class="offer-icon">🎁</div>
+                <h3>Special Promotions</h3>
+                <p>
+                    Check whether any promotional benefits are available
+                    for your selected motorcycle.
+                </p>
+                <a href="./showroom.html">Find a Showroom</a>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-icon">🏍️</div>
+                <h3>Exchange Benefits</h3>
+                <p>
+                    Ask the dealer whether an exchange programme is available
+                    for your existing motorcycle.
+                </p>
+                <a href="./showroom.html">Find a Showroom</a>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-icon">💳</div>
+                <h3>Finance Offers</h3>
+                <p>
+                    Enquire about lender-specific interest rates,
+                    repayment options and finance schemes.
+                </p>
+                <a href="./showroom.html">Find a Showroom</a>
+            </div>
+
+        </div>
+
+        <p class="offer-note">
+            Note: Offers and finance schemes are subject to availability,
+            eligibility and dealer or lender terms. Please confirm current
+            details directly with an authorised showroom.
+        </p>
+
+    </section>
+
+    <!-- FINANCE PROCESS -->
+    <section class="finance-process">
+
+        <div class="emi-heading">
+            <span>HOW IT WORKS</span>
+            <h2>Steps to Apply for Bike Finance</h2>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card">
+                <span>01</span>
+                <h3>Select Your Bike</h3>
+                <p>Choose the Royal Enfield motorcycle you want to purchase.</p>
+            </div>
+
+            <div class="process-card">
+                <span>02</span>
+                <h3>Discuss Finance</h3>
+                <p>Ask the showroom about available finance providers and plans.</p>
+            </div>
+
+            <div class="process-card">
+                <span>03</span>
+                <h3>Submit Documents</h3>
+                <p>Provide the documents requested by the selected lender.</p>
+            </div>
+
+            <div class="process-card">
+                <span>04</span>
+                <h3>Loan Approval</h3>
+                <p>Complete the lender's approval and purchase formalities.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+<!-- FOOTER -->
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- BRAND INFORMATION -->
+        <div class="footer-about">
+            <div class="footer-logo">
+                <img src="images/royal enfield logo.jpg" alt="Royal Enfield logo">
+                <h2>ROYAL ENFIELD</h2>
+            </div>
+
+            <h3>Explore Royal Enfield in Chennai</h3>
+
+            <p>
+                Discover Royal Enfield motorcycles, showroom information,
+                bike prices, test rides, finance options and service details
+                in Chennai.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="./index.html#home">Home</a></li>
+                <li><a href="./showroom.html">Showrooms</a></li>
+                <li><a href="./bikes.html">Explore Bikes</a></li>
+                <li><a href="./prices.html">Bike Prices</a></li>
+            </ul>
+        </div>
+
+        <!-- CUSTOMER INFORMATION -->
+        <div class="footer-links">
+            <h3>Customer Information</h3>
+
+            <ul>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./emi-offers.html">EMI & Offers</a></li>
+                <li><a href="./why-choose-us.html">Why Choose Us</a></li>
+                <li><a href="./faq.html">FAQs</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT INFORMATION -->
+        <div class="footer-contact">
+            <h3>Explore More</h3>
+
+            <p>
+                Looking for a Royal Enfield motorcycle in Chennai?
+                Explore showroom information and plan your next ride.
+            </p>
+
+            <a href="./showroom.html" class="footer-button">
+                Find a Showroom
+            </a>
+
+            <a href="./index.html#test-ride" class="footer-text-link">
+                Enquire About a Test Ride
+            </a>
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+
+        <p>© 2026 Royal Enfield Chennai. All rights reserved.</p>
+
+        <p>
+            Independent informational website.
+            Not an official Royal Enfield website.
+        </p>
+
+    </div>
+
+</footer>
+
+    
+    
+    
+    <script src="./script.js"></script>
+</body>
+</html>

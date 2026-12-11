@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book a Royal Enfield Test Ride in Chennai</title>
+
+    <meta name="description" content="Enquire about a Royal Enfield test ride in Chennai. Select your preferred bike, showroom location, date and time.">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="main-header">
+        <nav class="navbar">
+
+            <div class="logo">
+                <img src="images/royal enfield logo.jpg" alt="Royal Enfield logo">
+                <span>ROYAL ENFIELD</span>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html#home">Home</a></li>
+                <li><a href="./showroom.html">Showrooms</a></li>
+                <li><a href="./bikes.html">Bikes</a></li>
+                <li><a href="./prices.html">Price</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./emi-offers.html">EMI & Offers</a></li>
+                <li><a href="./why-choose-us.html">Why Choose Us</a></li>
+                <li><a href="./faq.html">FAQ</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./test-ride.html" class="nav-button">Book a Test Ride</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="test-ride-hero">
+        <div class="test-ride-hero-content">
+
+            <span>EXPERIENCE THE RIDE</span>
+
+            <h1>Book a Royal Enfield Test Ride in Chennai</h1>
+
+            <p>
+                Interested in a Royal Enfield motorcycle?
+                Submit your preferred bike and test ride details
+                to enquire about availability at a showroom in Chennai.
+            </p>
+
+            <a href="#test-ride-form" class="test-ride-btn">
+                Book Your Test Ride
+            </a>
+
+        </div>
+    </section>
+
+    <!-- TEST RIDE FORM SECTION -->
+    <section class="test-ride-section" id="test-ride-form">
+
+        <div class="test-ride-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="test-ride-info">
+
+                <span>YOUR NEXT RIDE STARTS HERE</span>
+
+                <h2>Experience Your Favourite Motorcycle</h2>
+
+                <p>
+                    A test ride helps you understand a motorcycle's
+                    comfort, riding position, handling and overall feel
+                    before making a purchase decision.
+                </p>
+
+                <div class="test-ride-benefit">
+                    <span>01</span>
+                    <div>
+                        <h3>Choose Your Bike</h3>
+                        <p>Select the Royal Enfield model you want to experience.</p>
+                    </div>
+                </div>
+
+                <div class="test-ride-benefit">
+                    <span>02</span>
+                    <div>
+                        <h3>Select Your Preferred Date</h3>
+                        <p>Tell us the date and time that are convenient for you.</p>
+                    </div>
+                </div>
+
+                <div class="test-ride-benefit">
+                    <span>03</span>
+                    <div>
+                        <h3>Choose a Showroom Location</h3>
+                        <p>Enter your preferred showroom or area in Chennai.</p>
+                    </div>
+                </div>
+
+                <a href="./bikes.html" class="test-ride-text-link">
+                    Explore Royal Enfield Bikes
+                </a>
+
+            </div>
+
+            <!-- TEST RIDE FORM -->
+            <div class="test-ride-form-container">
+
+                <h2>Test Ride Enquiry Form</h2>
+
+                <p>Enter your details below.</p>
+
+                <form id="testRideForm">
+
+                    <label for="rideName">Your Name</label>
+                    <input
+                        type="text"
+                        id="rideName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="ridePhone">Mobile Number</label>
+                    <input
+                        type="tel"
+                        id="ridePhone"
+                        placeholder="Enter 10-digit mobile number"
+                        maxlength="10"
+                        required
+                    >
+
+                    <label for="rideEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="rideEmail"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <label for="rideBike">Select Bike Model</label>
+                    <select id="rideBike" required>
+                        <option value="">Select your bike</option>
+                        <option value="Classic 350">Classic 350</option>
+                        <option value="Hunter 350">Hunter 350</option>
+                        <option value="Bullet 350">Bullet 350</option>
+                        <option value="Meteor 350">Meteor 350</option>
+                        <option value="Himalayan 450">Himalayan 450</option>
+                        <option value="Guerrilla 450">Guerrilla 450</option>
+                        <option value="Interceptor 650">Interceptor 650</option>
+                        <option value="Continental GT 650">Continental GT 650</option>
+                    </select>
+
+                    <label for="rideLocation">Preferred Showroom / Area</label>
+                    <input
+                        type="text"
+                        id="rideLocation"
+                        placeholder="Enter your preferred area in Chennai"
+                        required
+                    >
+
+                    <label for="rideDate">Preferred Test Ride Date</label>
+                    <input
+                        type="date"
+                        id="rideDate"
+                        required
+                    >
+
+                    <label for="rideTime">Preferred Time</label>
+                    <select id="rideTime" required>
+                        <option value="">Select preferred time</option>
+                        <option value="Morning">Morning</option>
+                        <option value="Afternoon">Afternoon</option>
+                        <option value="Evening">Evening</option>
+                    </select>
+
+                    <button type="submit" class="test-ride-submit">
+                        Submit Test Ride Enquiry
+                    </button>
+
+                    <p id="testRideMessage"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TEST RIDE INFORMATION -->
+    <section class="test-ride-tips">
+
+        <div class="test-ride-heading">
+            <span>BEFORE YOUR TEST RIDE</span>
+            <h2>Things to Keep in Mind</h2>
+        </div>
+
+        <div class="test-ride-tips-grid">
+
+            <div class="test-ride-tip-card">
+                <div>🪪</div>
+                <h3>Carry Your Documents</h3>
+                <p>
+                    Carry a valid driving licence and any documents
+                    requested by the dealership.
+                </p>
+            </div>
+
+            <div class="test-ride-tip-card">
+                <div>📅</div>
+                <h3>Confirm Availability</h3>
+                <p>
+                    Test ride dates and timings depend on showroom
+                    availability. Confirm your appointment with the dealer.
+                </p>
+            </div>
+
+            <div class="test-ride-tip-card">
+                <div>🪖</div>
+                <h3>Follow Safety Instructions</h3>
+                <p>
+                    Follow the dealership's safety instructions and
+                    test ride requirements.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="images/royal enfield logo.jpg" alt="Royal Enfield logo">
+                    <h2>ROYAL ENFIELD</h2>
+                </div>
+
+                <h3>Explore Royal Enfield in Chennai</h3>
+
+                <p>
+                    Discover Royal Enfield motorcycles, showroom information,
+                    bike prices, test rides, finance options and service details
+                    in Chennai.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="./index.html#home">Home</a></li>
+                    <li><a href="./showroom.html">Showrooms</a></li>
+                    <li><a href="./bikes.html">Explore Bikes</a></li>
+                    <li><a href="./prices.html">Bike Prices</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Information</h3>
+                <ul>
+                    <li><a href="./services.html">Services</a></li>
+                    <li><a href="./emi-offers.html">EMI & Offers</a></li>
+                    <li><a href="./why-choose-us.html">Why Choose Us</a></li>
+                    <li><a href="./faq.html">FAQs</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Explore More</h3>
+
+                <p>
+                    Looking for a Royal Enfield motorcycle in Chennai?
+                    Explore showroom information and plan your next ride.
+                </p>
+
+                <a href="./showroom.html" class="footer-button">
+                    Find a Showroom
+                </a>
+
+                <a href="./test-ride.html" class="footer-text-link">
+                    Book a Test Ride
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Royal Enfield Chennai. All rights reserved.</p>
+            <p>Independent informational website. Not an official Royal Enfield website.</p>
+        </div>
+
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
